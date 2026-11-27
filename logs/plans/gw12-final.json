@@ -1,0 +1,178 @@
+{
+  "gw": 12,
+  "window": "final",
+  "generated_at": "2026-11-27T14:30:42.701408+00:00",
+  "deadline_utc": "2026-11-27 18:30:00+00:00",
+  "free_transfers": 1,
+  "ft_assumed": true,
+  "bank": 2.9,
+  "bank_after": 0.6,
+  "hits": 0,
+  "transfers_in": [
+    4
+  ],
+  "transfers_out": [
+    8
+  ],
+  "lineup": [
+    124,
+    68,
+    115,
+    166,
+    411,
+    4,
+    79,
+    15,
+    112,
+    40,
+    572
+  ],
+  "bench": [
+    1,
+    204,
+    453,
+    449
+  ],
+  "captain": 124,
+  "vice": 68,
+  "expected_points": 57.29,
+  "squad": [
+    1,
+    4,
+    15,
+    40,
+    68,
+    79,
+    112,
+    115,
+    124,
+    166,
+    204,
+    411,
+    449,
+    453,
+    572
+  ],
+  "xpts": {
+    "1": 2.84,
+    "449": 2.19,
+    "4": 4.89,
+    "68": 5.1,
+    "166": 4.97,
+    "453": 3.58,
+    "40": 3.98,
+    "8": 3.69,
+    "204": 3.75,
+    "15": 4.65,
+    "79": 4.73,
+    "112": 4.57,
+    "115": 5.02,
+    "411": 4.92,
+    "124": 5.34,
+    "572": 3.79
+  },
+  "pos": {
+    "1": 1,
+    "449": 2,
+    "4": 2,
+    "68": 3,
+    "166": 4,
+    "453": 3,
+    "40": 3,
+    "8": 2,
+    "204": 2,
+    "15": 3,
+    "79": 4,
+    "112": 2,
+    "115": 2,
+    "411": 4,
+    "124": 3,
+    "572": 1
+  },
+  "names": {
+    "1": "Raya",
+    "449": "Hall",
+    "4": "Gabriel",
+    "68": "Tavernier",
+    "166": "N.Jackson",
+    "453": "Barnes",
+    "40": "Rogers",
+    "8": "Calafiori",
+    "204": "Mitchell",
+    "15": "\u00d8degaard",
+    "79": "Evanilson",
+    "112": "Van Hecke",
+    "115": "De Cuyper",
+    "411": "Haaland",
+    "124": "Gro\u00df",
+    "572": "Tzolakis"
+  },
+  "price": {
+    "1": 6.2,
+    "449": 5.2,
+    "4": 8.1,
+    "68": 6.8,
+    "166": 7.3,
+    "453": 6.0,
+    "40": 8.3,
+    "8": 5.9,
+    "204": 4.4,
+    "15": 6.7,
+    "79": 6.6,
+    "112": 5.2,
+    "115": 5.6,
+    "411": 15.7,
+    "124": 6.3,
+    "572": 4.7
+  },
+  "sell": {
+    "1": 6.1,
+    "449": 5.1,
+    "4": 8.1,
+    "68": 6.4,
+    "166": 7.0,
+    "453": 6.0,
+    "40": 7.9,
+    "8": 5.8,
+    "204": 4.4,
+    "15": 6.6,
+    "79": 6.5,
+    "112": 5.1,
+    "115": 5.4,
+    "411": 15.6,
+    "124": 6.0,
+    "572": 4.6
+  },
+  "injuries": [
+    [
+      "Raya",
+      "Shoulder injury - 75% chance of playing"
+    ],
+    [
+      "Hall",
+      "Unspecified injury - 75% chance of playing"
+    ]
+  ],
+  "later": [
+    "GW13 Hall \u2192 Hill",
+    "GW14 no transfers"
+  ],
+  "chip_lines": [
+    "<b>Chips</b>: 3 left, use by GW19 (8 GWs, one chip per GW)",
+    "\u2022 Triple Captain: hold, no week stands out yet (best GW16 +5.6 with Haaland, next +5.5)",
+    "\u2022 Bench Boost: hold, no week stands out yet (best GW15 +15.1, next +14.5)",
+    "\u2022 Free Hit: hold, no week stands out yet (best GW14 +4.3, next +4.3)"
+  ],
+  "cap_score": {
+    "124": 4.99,
+    "68": 4.75,
+    "166": 4.48,
+    "411": 4.44,
+    "79": 4.3,
+    "15": 4.34,
+    "40": 3.71
+  },
+  "notes": [
+    "Squad is as of the last deadline; transfers already made this week are not visible without a token."
+  ]
+}
