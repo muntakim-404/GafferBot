@@ -55,7 +55,7 @@
   "errors": [],
   "last_deadline_utc": "2027-01-01T18:30:00+00:00",
   "score_fails": {},
-  "fail_streak": 1,
+  "fail_streak": 0,
   "last_error": {
     "at": "2026-12-29T21:31:04.463693+00:00",
     "stage": "reading FPL's gameweek list",
