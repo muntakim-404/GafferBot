@@ -55,11 +55,11 @@
   "errors": [],
   "last_deadline_utc": "2027-01-01T18:30:00+00:00",
   "score_fails": {},
-  "fail_streak": 0,
+  "fail_streak": 1,
   "last_error": {
-    "at": "2026-11-19T04:30:43.210458+00:00",
-    "stage": "reading your Telegram messages",
-    "error": "TelegramError: Telegram getUpdates failed: ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=20.0)",
-    "streak": 8
+    "at": "2026-12-29T21:31:04.463693+00:00",
+    "stage": "reading FPL's gameweek list",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://fantasy.premierleague.com/api/bootstrap-static/",
+    "streak": 1
   }
 }
