@@ -43,7 +43,8 @@
     "19": [
       "early",
       "final"
-    ]
+    ],
+    "20": []
   },
   "scored": [
     10,
@@ -57,7 +58,7 @@
     18
   ],
   "errors": [],
-  "last_deadline_utc": "2027-01-01T18:30:00+00:00",
+  "last_deadline_utc": "2027-01-05T18:00:00+00:00",
   "score_fails": {},
   "fail_streak": 0,
   "last_error": {
